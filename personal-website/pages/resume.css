@@ -1,0 +1,170 @@
+.name-box, .link-box {
+  width: 47%;
+  padding: 1px;
+}
+
+.name-box, .link-box, .image-box {
+  display: flex;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #FFE5EC;
+}
+
+.header-box {
+  background-color: #B5C7EB;
+  padding: 2px;
+  border: 2px solid;
+  display: flex;
+  justify-content: space-evenly;
+  border-radius: 20px;
+  border-color: rgba(128, 128, 128, 0.8);
+  box-shadow: rgba(0, 0, 0, 0.3) 3px 3px 3px;
+  width: 100%;
+}
+
+.name-box {
+  align-items: left;
+  width: 60%;
+  margin-left: auto;
+}
+
+.link-box {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: right;
+  box-sizing: content-box;
+  width: 30%;
+  margin-left: auto;
+}
+
+.content-box {
+  display: flex;
+  height: min(30vw, 500px);
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.image-box {
+  width: 20%;
+  margin: 10px;
+  justify-content: center;
+}
+
+.image-box img {
+  border: 2px solid;
+  border-radius: 20px;
+  border-color: rgba(128, 128, 128, 0.8);
+  box-shadow: rgba(0, 0, 0, 0.3) 3px 3px 3px;
+}
+
+.information-box {
+  width: 40%;
+  margin: 10px;
+  align-content: center;
+}
+
+p {
+  text-align: center;
+  font-size: min(2.2vw, 20pt);
+}
+
+/*Page 2*/
+
+.about-box {
+  font-size: max(0.9vw, 10pt);
+  width: 90%;
+  margin: 60px;
+  display: flex;
+  margin-right: 50px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+}
+
+.experience-title, .lead-involvement-title, 
+.project-title, .award-events-title, .skill-title {
+  font-size: clamp(10px, 1.0vw, 15px);
+  border-bottom: 2px solid;
+  width: 100%;
+}
+
+.job-title-1, .job-title-2, .job-title-3, 
+.rus-title, .jkd-title, .ds-title, .psb-title,
+.data1-title, .data2-title, .pd-title, 
+.software-lang-title  {
+  font-size: clamp(10px, 1.5vw, 15px);
+  width: 49%;
+  margin-block-end: -1.0em;
+}
+
+.dates-jb1, .dates-jb2, .dates-jb3,
+.rus-dates, .jkd-dates, .ds-dates, .psb-dates,
+.data1-dates, .data2-dates {
+  font-size: clamp(10px, 1.0vw, 15px);
+  width: 49%;
+  text-align: right;
+}
+
+.experience-content-jb1, .experience-content-jb2, .experience-content-jb3,
+.rus-content, .jkd-content, .ds-content, .psb-content, .pd-content, 
+.csl-content {
+  font-size: clamp(15px, 1.2vw, 20px);
+  width: 100%;
+}
+
+.experience-content-jb1 h2, .experience-content-jb2 h2, .experience-content-jb3 h2,
+.rus-content h2, .jkd-content h2, .ds-content h2, .psb-content h2, .pd-content h2, 
+.csl-content h2, .rus-title h2, .jkd-title h2, .ds-title h2, .psb-title h2, 
+.data1-title h2, .data2-title h2, .pd-title h2, .software-lang-title h2 {
+  font-size: clamp(15px, 1.2vw, 20px);
+  width: 100%;
+}
+
+/*Page 3*/
+
+.contact-box {
+  margin: 5%;
+  padding: 5%;
+  border: 2px solid;
+  border-radius: 50px;
+  height: min(30vw, 400px);
+  background-color: #DBCDF0;
+  border-color: rgba(128, 128, 128, 0.8);
+  box-shadow: rgba(0, 0, 0, 0.3) 3px 3px 3px;
+}
+
+.contact-title {
+  font-size: clamp(12px, 1.5vw, 19px);
+  text-align: center;
+  padding: 5%;
+}
+
+.contact-info-box h2 {
+  font-size: clamp(20px, 0.5vw, 25px);
+}
+
+.data1-title img, .data2-title img {
+  width: 30%;
+  margin: 10px;
+  justify-content: center;
+  border: 2px solid;
+  border-radius: 20px;
+  border-color: rgba(128, 128, 128, 0.8);
+  box-shadow: rgba(0, 0, 0, 0.3) 3px 3px 3px;
+}
+
+.flower-img {
+  width: 0px;
+  z-index: 1;
+  align-content: end;
+}
+
+.flower-img img {
+  height: 25vw;
+}
+
