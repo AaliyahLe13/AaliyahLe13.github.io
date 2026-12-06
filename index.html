@@ -45,26 +45,34 @@
 
         <form id="icecreamform">
             <label for="icecream-input">What is your favorite icecream?</label>
-            <input type="text" id="icecream-input" name="icecream">
-            <button type="submit">Confirm!</button>
+            <input type="text" id="icecream-input" name="flavorinput">
+            <button type="button" onclick="icecream()">Confirm!</button>
         </form>
+        <p id="message"></p>
       </div>
 
       <script>
-        const form = document.getElementById("icecreamform");
-        const input = document.getElementById("icecream-input");
 
-        const w_length = /^[A-Za-z ]{3,25}$/;
+        function icecream() {
 
-        form.addEventListener("submit", function(event) {
-          event.preventDefault();
+          const input = document.getElementById("icecream-input");
+          const flavor = input.value.trim()
+          const w_length = /^[A-Za-z ]{3,25}$/;
 
-          if(w_length.test(input.value.trim())) {
-            window.alert("Sounds Delicious!")
+          if(w_length.test(flavor)) {
+            document.getElementById("message").textContent = "Sounds delicious!";
+            document.getElementById("message").style.color = "green";
+
+            const item = document.createElement("li");
+            item.textContent = flavor;
+            list.appendChild(item);
+
           } else {
-            window.alert("Use 3-25 letters or spaces only!")
-          }
-        });
+            document.getElementById("message").textContent = "Use 3-25 letters only, no number";
+            document.getElementById("message").style.color = "red";
+          };
+        };
+
       </script>
     </div>
   </body>

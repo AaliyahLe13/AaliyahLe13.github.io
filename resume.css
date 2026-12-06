@@ -91,7 +91,7 @@ p {
 
 #icecreamform {
   font-size: 21px;
-  margin: 80px;
+  margin: 70px;
 }
 
 .strawicecreamimg {
@@ -134,6 +134,11 @@ p {
   to {
     transform: rotate(-10deg);
   }
+}
+
+#message {
+  font-size: 20px;
+  margin: -60px;
 }
 
 /*Page 2*/
