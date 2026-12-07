@@ -1,8 +1,15 @@
+:root {
+  --bs-body-font-family: 'Times New Roman', Times, serif;
+  --bs-body-bg:#FFE5EC;
+
+}
+
 .name-box, .link-box, .image-box {
   display: flex;
 }
 
 body {
+  --bs-body-font-family: 'Times New Roman', Times, serif;
   font-family: 'Times New Roman', Times, serif;
   display: flex;
   flex-wrap: wrap;
@@ -47,6 +54,10 @@ body {
   }
 }
 
+.link-box a {
+  font-size: 25px;
+}
+
 .content-box {
   display: flex;
   justify-content: center;
@@ -75,8 +86,8 @@ body {
 }
 
 .information-box {
-  width: 700px;
-  margin: 40px;
+  width: 800px;
+  margin: 50px;
   align-content: center;
   font-size: 30px;
   @media(max-width:1040px) {
@@ -86,11 +97,14 @@ body {
 }
 
 p {
+  color: black;
   text-align: center;
 }
 
 #icecreamform {
-  font-size: 21px;
+  align-content: center;
+  color: black;
+  font-size: 20px;
   margin: 70px;
 }
 
@@ -151,6 +165,7 @@ p {
   margin-right: 50px;
   flex-wrap: wrap;
   justify-content: space-between;
+  color: black;
 
 }
 
@@ -204,6 +219,7 @@ p {
   background-color: #DBCDF0;
   border-color: rgba(128, 128, 128, 0.8);
   box-shadow: rgba(0, 0, 0, 0.3) 3px 3px 3px;
+  color: black;
 }
 
 .contact-title {
@@ -225,11 +241,14 @@ p {
 .flower-img {
   width: 0px;
   z-index: 1;
+  position: relative;
   align-content: end;
 }
 
 .flower-img img {
-  height: 25vw;
-  float: left;
+  height: min(50vw, 400px);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-75%, -10%);
 }
-
