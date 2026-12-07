@@ -83,6 +83,7 @@ body {
   @media(max-width:1040px) {
     width: 200px
   }
+  color: black;
 }
 
 .information-box {
@@ -94,6 +95,10 @@ body {
     font-size: 14px;
     width: 400px;
   }
+}
+
+img {
+  color: black;
 }
 
 p {
@@ -128,6 +133,7 @@ p {
 
 .strawicecreamimg img, .chocoicecreamimg img{
   width: 80px;
+  color: black;
 }
 
 @keyframes strawberryice {
